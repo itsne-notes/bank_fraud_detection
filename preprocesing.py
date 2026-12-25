@@ -1,6 +1,3 @@
-# ==============================================================================
-# TAHAP 1: IMPORT DATA, EDA AWAL, FEATURE ENGINEERING & SPLIT DATA
-# ==============================================================================
 import joblib
 import pandas as pd
 from sklearn.model_selection import train_test_split
