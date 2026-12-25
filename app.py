@@ -1,7 +1,3 @@
-# ==============================================================================
-# TAHAP 3: APLIKASI WEB DEPLOYMENT (STREAMLIT)
-# ==============================================================================
-import streamlit as st
 import joblib
 import pandas as pd
 
