@@ -1,6 +1,3 @@
-# ==============================================================================
-# TAHAP 2: PREPROCESSING PIPELINE, TUNING 3 MODEL, EVALUASI & SIMPAN MODEL
-# ==============================================================================
 import joblib
 import pandas as pd
 import matplotlib.pyplot as plt
